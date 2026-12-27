@@ -1,10 +1,10 @@
+import Header from "./components/Header";
+
 export default function Home() {
   return (
     <main className="p-4 space-y-4">
 
-      <header className="border p-4 text-center">
-        Header
-      </header>
+      <Header/>
 
       <nav className="border p-4 text-center">
         Navigation
