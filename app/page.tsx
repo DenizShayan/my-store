@@ -1,4 +1,5 @@
 import Header from "./components/Header";
+import Hero from "./components/Hero";
 
 export default function Home() {
   return (
@@ -6,13 +7,7 @@ export default function Home() {
 
       <Header/>
 
-      <nav className="border p-4 text-center">
-        Navigation
-      </nav>
-
-      <section className="border h-64 grid place-items-center">
-        Hero Section
-      </section>
+      <Hero/>
 
       <section className="border p-4 text-center">
         Categories
