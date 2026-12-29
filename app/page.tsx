@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import Categories from "./components/Categories";
 
 export default function Home() {
   return (
@@ -9,9 +10,9 @@ export default function Home() {
 
       <Hero/>
 
-      <section className="border p-4 text-center">
-        Categories
-      </section>
+      <Categories/>
+
+
 
       <section className="border p-4">
         <h2 className="text-center mb-4">
