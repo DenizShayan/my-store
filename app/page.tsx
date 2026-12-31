@@ -1,6 +1,7 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Categories from "./components/Categories";
+import Products from "./components/Products";
 
 export default function Home() {
   return (
@@ -13,24 +14,9 @@ export default function Home() {
       <Categories/>
 
 
-
-      <section className="border p-4">
-        <h2 className="text-center mb-4">
-          Featured Products
-        </h2>
-
-        <div className="grid grid-cols-3 gap-4">
-          {Array.from({ length: 6 }, (_, i) => (
-            <div
-              key={i}
-              className="border h-32 grid place-items-center"
-            >
-              Product {i + 1}
-            </div>
-          ))}
-        </div>
-      </section>
-
+      <Products/>
+ 
+ 
       <footer className="border p-4 text-center">
         Footer
       </footer>
