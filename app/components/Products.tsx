@@ -27,7 +27,7 @@ export default function Products() {
                     <button className="border rounded-lg px-6 py-3 bg-blue-700 text-white hover:bg-blue-800 cursor-pointer transition-colors duration-300"> Add to Cart</button>
                 </div>
             ))}
-            </div>
+        </div>
         </section>
     );
 }
